@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gogolplex Technologies</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/logo.png" alt="Gogolplex Logo">
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="javascript:void(0);" id="contactBtn" class="contact-btn">Contact</a>
+        </div>
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Let’s Connect</h2>
+            <p>Email: rbg@googolplextechnologies.com</p>
+            <p>Phone: +63 912 345 6789</p>
+            <p>Address: Tacloban City, Leyte PH 6500</p>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+<section id="home" class="home-section">
+    <video autoplay muted loop class="home-video">
+        <source src="assets/home-vid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="home-overlay">
+        <h1>Make it Googolplex.</h1>
+        <p>Empowering individuals and businesses with smarter tech products.</p>
+    </div>
+</section>
+
+
+    <!-- Products Section -->
+<section id="products" class="products-section">
+    <h2>Our Products</h2>
+    <p class="products-section-description">
+    Discover our innovative range of tech solutions designed to empower businesses and individuals. From high-performance printers to interactive displays, each product combines cutting-edge technology with reliability to help you achieve more, faster, and smarter.
+</p>
+    <div class="product-carousel">
+        <div class="product-card">
+            <img src="assets/LED.png" alt="LED Wall">
+            <h3>LED Wall</h3>
+            <p>Massive display for high-impact visuals indoors and outdoors.</p>
+            <button class="see-more-btn" data-modal="modal1">See More</button>
+        </div>
+        <div id="modal1" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>LED Wall</h2>
+                <img src="assets/LED.png" alt="LED Wall" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Size</td><td>10x5 ft</td></tr>
+                    <tr><td>Resolution</td><td>4K</td></tr>
+                    <tr><td>Brightness</td><td>1000 nits</td></tr>
+                    <tr><td>Contrast Ratio</td><td>5000:1</td></tr>
+                    <tr><td>Input Type</td><td>HDMI/DisplayPort</td></tr>
+                    <tr><td>Weight</td><td>120 kg</td></tr>
+                    <tr><td>Power Consumption</td><td>450W</td></tr>
+                    <tr><td>Refresh Rate</td><td>60Hz</td></tr>
+                    <tr><td>Viewing Angle</td><td>160°</td></tr>
+                    <tr><td>Operating Temp</td><td>-10°C to 50°C</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/TV.png" alt="Interactive TV">
+            <h3>Interactive TV</h3>
+            <p>Touch-enabled TV for presentations and collaborations.</p>
+            <button class="see-more-btn" data-modal="modal2">See More</button>
+        </div>
+        <div id="modal2" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>Interactive TV</h2>
+                <img src="assets/TV.png" alt="Interactive TV" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Screen Size</td><td>75"</td></tr>
+                    <tr><td>Touch</td><td>10-point multi-touch</td></tr>
+                    <tr><td>Resolution</td><td>4K UHD</td></tr>
+                    <tr><td>Brightness</td><td>500 nits</td></tr>
+                    <tr><td>Operating System</td><td>Android</td></tr>
+                    <tr><td>Connectivity</td><td>WiFi/Bluetooth</td></tr>
+                    <tr><td>Ports</td><td>HDMI, USB, Ethernet</td></tr>
+                    <tr><td>Weight</td><td>45 kg</td></tr>
+                    <tr><td>Speakers</td><td>20W Stereo</td></tr>
+                    <tr><td>Warranty</td><td>3 years</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/altalink.png" alt="Xerox Altalink C8055">
+            <h3>Xerox Altalink C8055</h3>
+            <p>High-performance printer with superior connectivity for offices.</p>
+            <button class="see-more-btn" data-modal="modal3">See More</button>
+        </div>
+        <div id="modal3" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>Xerox Altalink C8055</h2>
+                <img src="assets/altalink.png" alt="Xerox Altalink C8055" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Speed</td><td>55 ppm</td></tr>
+                    <tr><td>Resolution</td><td>1200 x 2400 dpi</td></tr>
+                    <tr><td>Connectivity</td><td>Ethernet, WiFi, USB</td></tr>
+                    <tr><td>Paper Capacity</td><td>2500 sheets</td></tr>
+                    <tr><td>Duplex</td><td>Automatic</td></tr>
+                    <tr><td>Scan Speed</td><td>70 ipm</td></tr>
+                    <tr><td>Memory</td><td>4 GB</td></tr>
+                    <tr><td>Processor</td><td>1.2 GHz</td></tr>
+                    <tr><td>Operating System</td><td>Windows, Mac</td></tr>
+                    <tr><td>Dimensions</td><td>25x24x30 in</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/T65.png" alt="colorWAVE T65">
+            <h3>colorWAVE T65</h3>
+            <p>Innovative color printing solution with modern controller tech.</p>
+            <button class="see-more-btn" data-modal="modal4">See More</button>
+        </div>
+        <div id="modal4" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>colorWAVE T65</h2>
+                <img src="assets/T65.png" alt="colorWAVE T65" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Speed</td><td>65 ppm</td></tr>
+                    <tr><td>Color Technology</td><td>LED</td></tr>
+                    <tr><td>Resolution</td><td>1200 dpi</td></tr>
+                    <tr><td>Controller</td><td>Latest Gen</td></tr>
+                    <tr><td>Media Size</td><td>Up to 36"</td></tr>
+                    <tr><td>Connectivity</td><td>WiFi, Ethernet</td></tr>
+                    <tr><td>Weight</td><td>150 kg</td></tr>
+                    <tr><td>Power Consumption</td><td>600W</td></tr>
+                    <tr><td>Operating Temp</td><td>15°C to 30°C</td></tr>
+                    <tr><td>Warranty</td><td>2 years</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/3230.png" alt="RISO CV3230">
+            <h3>RISO CV3230</h3>
+            <p>Blazing fast printing—130 ppm for ultra-speedy document output.</p>
+            <button class="see-more-btn" data-modal="modal5">See More</button>
+        </div>
+        <div id="modal5" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>RISO CV3230</h2>
+                <img src="assets/3230.png" alt="RISO CV3230" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Speed</td><td>130 ppm</td></tr>
+                    <tr><td>Resolution</td><td>600 dpi</td></tr>
+                    <tr><td>Ink Type</td><td>Oil-based</td></tr>
+                    <tr><td>Paper Capacity</td><td>500 sheets</td></tr>
+                    <tr><td>Duplex</td><td>Manual</td></tr>
+                    <tr><td>Connectivity</td><td>USB, Ethernet</td></tr>
+                    <tr><td>Weight</td><td>80 kg</td></tr>
+                    <tr><td>Dimensions</td><td>20x18x15 in</td></tr>
+                    <tr><td>Power Consumption</td><td>350W</td></tr>
+                    <tr><td>Operating Temp</td><td>10°C to 40°C</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/apeos.png" alt="ApeosPort 4020sd">
+            <h3>ApeosPort 4020sd</h3>
+            <p>Compact monochrome MFP with fast print and scan features.</p>
+            <button class="see-more-btn" data-modal="modal6">See More</button>
+        </div>
+        <div id="modal6" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>ApeosPort 4020sd</h2>
+                <img src="assets/apeos.png" alt="ApeosPort 4020sd" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Speed</td><td>40 ppm</td></tr>
+                    <tr><td>Scan Speed</td><td>45 ipm</td></tr>
+                    <tr><td>Resolution</td><td>1200 dpi</td></tr>
+                    <tr><td>Paper Capacity</td><td>1100 sheets</td></tr>
+                    <tr><td>Duplex</td><td>Automatic</td></tr>
+                    <tr><td>Connectivity</td><td>WiFi, Ethernet, USB</td></tr>
+                    <tr><td>Weight</td><td>70 kg</td></tr>
+                    <tr><td>Dimensions</td><td>22x20x18 in</td></tr>
+                    <tr><td>Memory</td><td>2 GB</td></tr>
+                    <tr><td>Operating Temp</td><td>15°C to 30°C</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/5300.png" alt="Canon imagePROGRAF TM-5300">
+            <h3>Canon imagePROGRAF TM-5300</h3>
+            <p>High-speed, high-color, super-silent large-format printing beast.</p>
+            <button class="see-more-btn" data-modal="modal7">See More</button>
+        </div>
+        <div id="modal7" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>Canon imagePROGRAF TM-5300</h2>
+                <img src="assets/5300.png" alt="Canon imagePROGRAF TM-5300" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Speed</td><td>53 ppm</td></tr>
+                    <tr><td>Color Technology</td><td>LUCIA PRO Ink</td></tr>
+                    <tr><td>Resolution</td><td>2400 dpi</td></tr>
+                    <tr><td>Media Size</td><td>Up to 36"</td></tr>
+                    <tr><td>Noise Level</td><td>Low</td></tr>
+                    <tr><td>Connectivity</td><td>WiFi, Ethernet, USB</td></tr>
+                    <tr><td>Weight</td><td>75 kg</td></tr>
+                    <tr><td>Dimensions</td><td>60x30x45 in</td></tr>
+                    <tr><td>Power Consumption</td><td>500W</td></tr>
+                    <tr><td>Warranty</td><td>1 year</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/5310.png" alt="Canon imagePROGRAF TX-5310">
+            <h3>Canon imagePROGRAF TX-5310</h3>
+            <p>36in printer with blazing speed and stunning quality on uncoated paper.</p>
+            <button class="see-more-btn" data-modal="modal8">See More</button>
+        </div>
+        <div id="modal8" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>Canon imagePROGRAF TX-5310</h2>
+                <img src="assets/5310.png" alt="Canon imagePROGRAF TX-5310" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Width</td><td>36 inches</td></tr>
+                    <tr><td>Print Speed</td><td>10.4 ipm</td></tr>
+                    <tr><td>Resolution</td><td>2400 dpi</td></tr>
+                    <tr><td>Media Type</td><td>Uncoated paper</td></tr>
+                    <tr><td>Ink Type</td><td>Pigment</td></tr>
+                    <tr><td>Connectivity</td><td>Ethernet, USB</td></tr>
+                    <tr><td>Weight</td><td>85 kg</td></tr>
+                    <tr><td>Dimensions</td><td>70x30x45 in</td></tr>
+                    <tr><td>Power Consumption</td><td>600W</td></tr>
+                    <tr><td>Warranty</td><td>1 year</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/5410.png" alt="Canon imagePROGRAF TX-5410">
+            <h3>Canon imagePROGRAF TX-5410</h3>
+            <p>44in printer built for pro workflows, consistent quality, and big prints.</p>
+            <button class="see-more-btn" data-modal="modal9">See More</button>
+        </div>
+        <div id="modal9" class="product-modal">
+            <div class="product-modal-content">
+                <span class="close">&times;</span>
+                <h2>Canon imagePROGRAF TX-5410</h2>
+                <img src="assets/5410.png" alt="Canon imagePROGRAF TX-5410" style="width:100%; max-width:400px; margin-bottom:20px;">
+                <table border="1" style="width:100%; border-collapse: collapse;">
+                    <tr><th>Specification</th><th>Details</th></tr>
+                    <tr><td>Print Width</td><td>44 inches</td></tr>
+                    <tr><td>Print Speed</td><td>12.3 ipm</td></tr>
+                    <tr><td>Resolution</td><td>2400 dpi</td></tr>
+                    <tr><td>Media Type</td><td>Coated and uncoated</td></tr>
+                    <tr><td>Ink Type</td><td>Pigment</td></tr>
+                    <tr><td>Connectivity</td><td>Ethernet, USB</td></tr>
+                    <tr><td>Weight</td><td>95 kg</td></tr>
+                    <tr><td>Dimensions</td><td>80x30x45 in</td></tr>
+                    <tr><td>Power Consumption</td><td>650W</td></tr>
+                    <tr><td>Warranty</td><td>1 year</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Services Section -->
+<section id="services" class="services-section">
+    <h2>What We Offer</h2>
+    <div class="services-container">
+        <div class="service-box">
+            <svg width="50" height="50" viewBox="0 0 24 24" fill="#800000" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L15 8H9L12 2ZM12 22C13.1 22 14 21.1 14 20H10C10 21.1 10.9 22 12 22ZM4 10H20V12H4V10Z"/>
+            </svg>
+            <h3>Services</h3>
+            <p>We provide high-quality tech solutions, installation, and maintenance for all your devices and displays to ensure smooth operations for your business.</p>
+        </div>
+        <div class="service-box">
+            <svg width="50" height="50" viewBox="0 0 24 24" fill="#800000" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM12 20C7.6 20 4 16.4 4 12C4 7.6 7.6 4 12 4C16.4 4 20 7.6 20 12C20 16.4 16.4 20 12 20ZM11 6H13V12H11V6ZM11 14H13V16H11V14Z"/>
+            </svg>
+            <h3>Warranties</h3>
+            <p>Our products come with comprehensive warranties to guarantee performance and provide peace of mind for all your tech investments.</p>
+        </div>
+        <div class="service-box">
+            <svg width="50" height="50" viewBox="0 0 24 24" fill="#800000" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 4C8.13 4 5 7.13 5 11c0 3.75 2.75 6.85 6.3 7.8V20h1.4v-1.2C16.25 17.85 19 14.75 19 11c0-3.87-3.13-7-7-7zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm0-6a2 2 0 100 4 2 2 0 000-4z"/>
+            </svg>
+            <h3>Support & Training</h3>
+            <p>We offer professional support and training services to help your team fully utilize our technology and ensure smooth operations.</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+                At Gogolplex Technologies, we are dedicated to empowering businesses and individuals with smarter technology solutions. 
+                From innovative displays to high-performance printing equipment, our mission is to provide reliable, efficient, 
+                and cutting-edge products that enhance productivity and drive success.
+            </p>
+            <p>
+                Our experienced team ensures seamless installation, maintenance, and support for all our products, 
+                helping you focus on what matters most—growing your business.
+            </p>
+        </div>
+        <div class="about-map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!4v1755675862035!6m8!1m7!1sS4FvqnavTXuP5kj-znh7Fg!2m2!1d11.18045075354637!2d124.9986584945979!3f55.29303!4f0!5f0.7820865974627469" 
+                width="600" height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>  
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-logo">
+            <img src="assets/googolplex.jpg" alt="Gogolplex Logo">
+        </div>
+        <div class="footer-contact">
+            <h4>Let's Connect</h4>
+            <p>Email: rbg@googolplextechnologies.com</p>
+            <p>Phone: +63 912 345 6789</p>
+            <p>Address: Tacloban City, Leyte PH 6500</p>
+        </div>
+        <div class="footer-rights">
+            <p>&copy; 2025 Gogolplex Technologies. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
